@@ -1,0 +1,6 @@
+{
+  "name": "AbhiFlow AI",
+  "description": "Fast, zero-login AI workspace for office operations (Tally Prime, GST notes, Excel/Sheets formulas, emails), file analysis, and general tasks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

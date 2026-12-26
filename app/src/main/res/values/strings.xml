@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">AbhiFlow AI</string>
+    <string name="brand_tagline">Office ops, simplified. Zero login. High accuracy.</string>
+    <string name="action_new_chat">New workspace</string>
+    <string name="action_toggle_theme">Toggle theme</string>
+    <string name="action_send">Send</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_attach">Attach file</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_copied">Copied</string>
+    <string name="action_export_txt">TXT</string>
+    <string name="action_export_csv">CSV</string>
+    <string name="action_export_pdf">PDF</string>
+    <string name="action_redact">Redact PII</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="action_clear_all">Clear all</string>
+    <string name="action_analyze_file">Analyze with AI</string>
+    <string name="action_close">Close</string>
+    <string name="show_reasoning">Show reasoning</string>
+    <string name="hide_reasoning">Hide reasoning</string>
+    <string name="pii_warning_title">Sensitive data detected</string>
+    <string name="privacy_badge">Zero login • Local only • No cloud file storage</string>
+    <string name="empty_history_title">No local sessions yet</string>
+    <string name="empty_history_body">Your chats stay strictly on this device and can be cleared anytime.</string>
+    <string name="clear_history_title">Clear all local history?</string>
+    <string name="clear_history_body">All saved chats on this device will be permanently removed.</string>
+    <string name="picker_title">Attach local file</string>
+    <string name="picker_documents_title">Documents &amp; Spreadsheets</string>
+    <string name="picker_documents_desc">Excel (.xlsx), CSV, PDF, Word (.docx), TXT, JSON, MD</string>
+    <string name="picker_images_title">Images &amp; Screenshots</string>
+    <string name="picker_images_desc">Invoices, receipts, whiteboards (PNG, JPG, WebP)</string>
+    <string name="picker_privacy_note">Files stay in device memory. Only sanitized extracts or selected media are sent securely to Gemini.</string>
+</resources>
